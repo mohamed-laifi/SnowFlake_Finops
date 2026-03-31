@@ -1,0 +1,6 @@
+target/
+dbt_packages/
+logs/
+logfile
+.DS_Store
+dbt_internal_packages/

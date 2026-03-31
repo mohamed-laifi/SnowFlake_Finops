@@ -1,0 +1,80 @@
+[
+  {
+    "macro_span": {
+      "start": {
+        "line": 1,
+        "col": 1,
+        "index": 0
+      },
+      "stop": {
+        "line": 4,
+        "col": 5,
+        "index": 98
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 1,
+        "col": 1,
+        "index": 0
+      },
+      "stop": {
+        "line": 1,
+        "col": 1,
+        "index": 0
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 9,
+        "col": 10,
+        "index": 147
+      },
+      "stop": {
+        "line": 9,
+        "col": 41,
+        "index": 178
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 6,
+        "col": 10,
+        "index": 49
+      },
+      "stop": {
+        "line": 6,
+        "col": 61,
+        "index": 100
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 11,
+        "col": 5,
+        "index": 184
+      },
+      "stop": {
+        "line": 13,
+        "col": 16,
+        "index": 349
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 8,
+        "col": 5,
+        "index": 106
+      },
+      "stop": {
+        "line": 10,
+        "col": 5,
+        "index": 282
+      }
+    }
+  }
+]

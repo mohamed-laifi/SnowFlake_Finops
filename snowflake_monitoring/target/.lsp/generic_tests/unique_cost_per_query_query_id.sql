@@ -1,0 +1,1 @@
+{{ test_unique(column_name="query_id", model=get_where_subquery(ref('cost_per_query'))) }}

@@ -1,0 +1,158 @@
+[
+  {
+    "macro_span": {
+      "start": {
+        "line": 1,
+        "col": 1,
+        "index": 0
+      },
+      "stop": {
+        "line": 1,
+        "col": 35,
+        "index": 34
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 1,
+        "col": 1,
+        "index": 0
+      },
+      "stop": {
+        "line": 1,
+        "col": 1,
+        "index": 0
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 15,
+        "col": 9,
+        "index": 411
+      },
+      "stop": {
+        "line": 20,
+        "col": 11,
+        "index": 592
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 15,
+        "col": 9,
+        "index": 377
+      },
+      "stop": {
+        "line": 151,
+        "col": 1,
+        "index": 2021
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 31,
+        "col": 10,
+        "index": 747
+      },
+      "stop": {
+        "line": 31,
+        "col": 43,
+        "index": 780
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 162,
+        "col": 10,
+        "index": 2176
+      },
+      "stop": {
+        "line": 162,
+        "col": 63,
+        "index": 2229
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 33,
+        "col": 24,
+        "index": 814
+      },
+      "stop": {
+        "line": 33,
+        "col": 44,
+        "index": 834
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 164,
+        "col": 24,
+        "index": 2263
+      },
+      "stop": {
+        "line": 164,
+        "col": 46,
+        "index": 2285
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 43,
+        "col": 10,
+        "index": 986
+      },
+      "stop": {
+        "line": 43,
+        "col": 68,
+        "index": 1044
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 174,
+        "col": 10,
+        "index": 2437
+      },
+      "stop": {
+        "line": 174,
+        "col": 88,
+        "index": 2515
+      }
+    }
+  },
+  {
+    "macro_span": {
+      "start": {
+        "line": 58,
+        "col": 10,
+        "index": 1414
+      },
+      "stop": {
+        "line": 58,
+        "col": 68,
+        "index": 1472
+      }
+    },
+    "expanded_span": {
+      "start": {
+        "line": 189,
+        "col": 10,
+        "index": 2885
+      },
+      "stop": {
+        "line": 189,
+        "col": 88,
+        "index": 2963
+      }
+    }
+  }
+]
