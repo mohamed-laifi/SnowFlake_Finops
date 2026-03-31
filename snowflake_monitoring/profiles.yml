@@ -1,0 +1,13 @@
+snowflake_monitoring:
+  outputs:
+    dev:
+      account: aleyrrl-qk98615
+      database: DBT_MONITORING
+      password: Mohammed1984laifi
+      role: ACCOUNTADMIN
+      schema: MONITORING_SCHEMA
+      threads: 4
+      type: snowflake
+      user: MOHAMMEDLAIFI
+      warehouse: MONITORING_WH
+  target: dev
