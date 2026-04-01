@@ -1038,3 +1038,449 @@ select datediff(
 20:08:46.466588 [debug]: Finished analyzing [  0.02s] model MONITORING_SCHEMA.daily_spend [success]
 20:08:46.466628 [info ]: Finished analyzing [  1.63s] (26 nodes, 0 skipped, 0 errors)
 20:08:46.472855 [info ]: Cached model count updated: 28 models (accurate)
+13:05:13.534173 [info ]: Started loading project
+13:05:13.535561 [info ]: Loading profiles.yml
+13:05:13.562757 [info ]: Started loading project
+13:05:13.563287 [info ]: Loading profiles.yml
+13:05:13.563381 [info ]: Finished loading project [  0.03s]
+13:05:13.581291 [info ]:    Started resolving packages from packages.yml
+13:05:13.942717 [info ]:   Finished [  0.36s] resolving packages from packages.yml
+13:05:13.942965 [debug]:    Started loading packages
+13:05:13.943435 [debug]:     Failed [  0.00s] packages (error: Operation cancelled)
+13:05:13.943823 [info ]: Finished loading project [  0.38s]
+13:05:13.973584 [info ]: Waiting for lease on 'target' directory
+13:05:14.090625 [info ]: Started loading project
+13:05:14.091371 [info ]: Loading profiles.yml
+13:05:14.096607 [info ]:    Started resolving packages from packages.yml
+13:05:14.305793 [info ]:   Finished [  0.21s] resolving packages from packages.yml
+13:05:14.305944 [debug]:    Started loading packages
+13:05:14.320349 [debug]:     Loaded [  0.01s] packages
+13:05:14.321785 [info ]: Finished loading project [  0.23s]
+13:05:14.322286 [info ]: Started parsing
+13:05:14.393468 [debug]: Finished parsing models\example\schema.yml [  0.01s]
+13:05:14.393595 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\cost_per_query.yml [  0.01s]
+13:05:14.396044 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+13:05:14.406701 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+13:05:14.411391 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\daily_rates.yml [  0.02s]
+13:05:14.420857 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.01s]
+13:05:14.421882 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+13:05:14.422617 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+13:05:14.426091 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+13:05:14.427251 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\daily_spend.yml [  0.02s]
+13:05:14.438048 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\dbt_queries.yml [  0.01s]
+13:05:14.454333 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\hourly_spend.yml [  0.02s]
+13:05:14.464513 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_base_object_access.yml [  0.01s]
+13:05:14.474165 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_base_table_access.yml [  0.01s]
+13:05:14.485026 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_direct_object_access.yml [  0.01s]
+13:05:14.495076 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_direct_table_access.yml [  0.01s]
+13:05:14.508942 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_history_enriched.yml [  0.01s]
+13:05:14.519192 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\sources.yml [  0.01s]
+13:05:14.533401 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_access_history.yml [  0.01s]
+13:05:14.547236 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_database_storage_usage_history.yml [  0.01s]
+13:05:14.556106 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_metering_daily_history.yml [  0.01s]
+13:05:14.569947 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_metering_history.yml [  0.01s]
+13:05:14.580618 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_query_history.yml [  0.01s]
+13:05:14.592288 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_rate_sheet_daily.yml [  0.01s]
+13:05:14.611409 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_remaining_balance_daily.yml [  0.02s]
+13:05:14.624512 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_serverless_task_history.yml [  0.01s]
+13:05:14.634958 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_stage_storage_usage_history.yml [  0.01s]
+13:05:14.647349 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_storage_usage.yml [  0.01s]
+13:05:14.662205 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_warehouse_metering_history.yml [  0.01s]
+13:05:14.670459 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\warehouse_credits_map.yml [  0.01s]
+13:05:14.679615 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\warehouses_type2_dimension.yml [  0.01s]
+13:05:14.688173 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_DB_WH.sql [  0.00s]
+13:05:14.689064 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_DataBase.sql [  0.00s]
+13:05:14.690046 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_Day.sql [  0.00s]
+13:05:14.690877 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_Day_DB.sql [  0.00s]
+13:05:14.691841 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_Day_Type.sql [  0.00s]
+13:05:14.692667 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_Day_WH.sql [  0.00s]
+13:05:14.693815 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_Expensive_Request.sql [  0.00s]
+13:05:14.694802 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_Type.sql [  0.00s]
+13:05:14.695657 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_WH.sql [  0.00s]
+13:05:14.696529 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_By_performance.sql [  0.00s]
+13:05:14.697785 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_Moy_By_Request.sql [  0.00s]
+13:05:14.698550 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Cost_Moy_By_WH.sql [  0.00s]
+13:05:14.699241 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Reaquest_Nbr_By_Day.sql [  0.00s]
+13:05:14.699590 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\Request_Slow_Expansive.sql [  0.00s]
+13:05:14.700389 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\Mart\real_vs_model_cost.sql [  0.00s]
+13:05:14.702261 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\cost_per_query.sql [  0.00s]
+13:05:14.704665 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\daily_rates.sql [  0.00s]
+13:05:14.705749 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\daily_spend.sql [  0.00s]
+13:05:14.707126 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\dbt_queries.sql [  0.00s]
+13:05:14.710604 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\hourly_spend.sql [  0.00s]
+13:05:14.711815 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_base_object_access.sql [  0.00s]
+13:05:14.712714 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_base_table_access.sql [  0.00s]
+13:05:14.713699 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_direct_object_access.sql [  0.00s]
+13:05:14.714975 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_direct_table_access.sql [  0.00s]
+13:05:14.715983 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\query_history_enriched.sql [  0.00s]
+13:05:14.716834 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\remaining_balance_daily_without_contract_view.sql [  0.00s]
+13:05:14.717824 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_access_history.sql [  0.00s]
+13:05:14.719739 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_database_storage_usage_history.sql [  0.00s]
+13:05:14.721069 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_metering_daily_history.sql [  0.00s]
+13:05:14.722689 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_metering_history.sql [  0.00s]
+13:05:14.723903 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_query_history.sql [  0.00s]
+13:05:14.725584 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_rate_sheet_daily.sql [  0.00s]
+13:05:14.726701 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_remaining_balance_daily.sql [  0.00s]
+13:05:14.727638 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_serverless_task_history.sql [  0.00s]
+13:05:14.728388 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_stage_storage_usage_history.sql [  0.00s]
+13:05:14.729123 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_storage_usage.sql [  0.00s]
+13:05:14.729810 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_usage_in_currency_daily.sql [  0.00s]
+13:05:14.731646 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\staging\stg_warehouse_metering_history.sql [  0.00s]
+13:05:14.732426 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\warehouse_credits_map.sql [  0.00s]
+13:05:14.762914 [debug]: Finished parsing dbt_packages\dbt_snowflake_monitoring\models\warehouses_type2_dimension.sql [  0.03s]
+13:05:14.772063 [debug]: Finished parsing target\generic_tests\unique_cost_per_query_query_id.sql [  0.00s]
+13:05:14.774010 [debug]: Finished parsing target\generic_tests\not_null_cost_per_query_query_id.sql [  0.00s]
+13:05:14.775436 [info ]: Finished parsing [  0.45s]
+13:05:14.775678 [info ]: Cached model count updated: 2 models (estimate)
+13:05:14.775689 [info ]: Cached model count updated: 42 models (accurate)
+13:05:14.775814 [info ]: Started scheduling
+13:05:14.776394 [info ]: Finished scheduling [  0.00s]
+13:05:14.776423 [debug]: Compilation - 41 nodes selected: {"model.dbt_snowflake_monitoring.Cost_By_DB_WH", "model.dbt_snowflake_monitoring.Cost_By_DataBase", "model.dbt_snowflake_monitoring.Cost_By_Day", "model.dbt_snowflake_monitoring.Cost_By_Day_DB", "model.dbt_snowflake_monitoring.Cost_By_Day_Type", "model.dbt_snowflake_monitoring.Cost_By_Day_WH", "model.dbt_snowflake_monitoring.Cost_By_Expensive_Request", "model.dbt_snowflake_monitoring.Cost_By_Type", "model.dbt_snowflake_monitoring.Cost_By_WH", "model.dbt_snowflake_monitoring.Cost_By_performance", "model.dbt_snowflake_monitoring.Cost_Moy_By_Request", "model.dbt_snowflake_monitoring.Cost_Moy_By_WH", "model.dbt_snowflake_monitoring.Reaquest_Nbr_By_Day", "model.dbt_snowflake_monitoring.cost_per_query", "model.dbt_snowflake_monitoring.daily_rates", "model.dbt_snowflake_monitoring.daily_spend", "model.dbt_snowflake_monitoring.dbt_queries", "model.dbt_snowflake_monitoring.hourly_spend", "model.dbt_snowflake_monitoring.query_base_object_access", "model.dbt_snowflake_monitoring.query_base_table_access", "model.dbt_snowflake_monitoring.query_direct_object_access", "model.dbt_snowflake_monitoring.query_direct_table_access", "model.dbt_snowflake_monitoring.query_history_enriched", "model.dbt_snowflake_monitoring.real_vs_model_cost", "model.dbt_snowflake_monitoring.remaining_balance_daily_without_contract_view", "model.dbt_snowflake_monitoring.stg_access_history", "model.dbt_snowflake_monitoring.stg_database_storage_usage_history", "model.dbt_snowflake_monitoring.stg_metering_daily_history", "model.dbt_snowflake_monitoring.stg_metering_history", "model.dbt_snowflake_monitoring.stg_query_history", "model.dbt_snowflake_monitoring.stg_rate_sheet_daily", "model.dbt_snowflake_monitoring.stg_remaining_balance_daily", "model.dbt_snowflake_monitoring.stg_serverless_task_history", "model.dbt_snowflake_monitoring.stg_stage_storage_usage_history", "model.dbt_snowflake_monitoring.stg_storage_usage", "model.dbt_snowflake_monitoring.stg_usage_in_currency_daily", "model.dbt_snowflake_monitoring.stg_warehouse_metering_history", "model.dbt_snowflake_monitoring.warehouse_credits_map", "model.dbt_snowflake_monitoring.warehouses_type2_dimension", "model.snowflake_monitoring.my_first_dbt_model", "model.snowflake_monitoring.my_second_dbt_model"}
+13:05:14.776443 [info ]: Started scheduling
+13:05:14.776834 [info ]: Finished scheduling [  0.00s]
+13:05:14.778336 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ORGANIZATION_USAGE", table: "RATE_SHEET_DAILY" }) and interval: None
+13:05:14.778426 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "DATABASE_STORAGE_USAGE_HISTORY" }) and interval: None
+13:05:14.778458 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ORGANIZATION_USAGE", table: "USAGE_IN_CURRENCY_DAILY" }) and interval: None
+13:05:14.778486 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "METERING_DAILY_HISTORY" }) and interval: None
+13:05:14.778511 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "SERVERLESS_TASK_HISTORY" }) and interval: None
+13:05:14.778539 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "WAREHOUSE_METERING_HISTORY" }) and interval: None
+13:05:14.778563 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "ACCESS_HISTORY" }) and interval: None
+13:05:14.778590 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "METERING_HISTORY" }) and interval: None
+13:05:14.778613 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "STAGE_STORAGE_USAGE_HISTORY" }) and interval: None
+13:05:14.778637 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "STORAGE_USAGE" }) and interval: None
+13:05:14.778662 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ACCOUNT_USAGE", table: "QUERY_HISTORY" }) and interval: None
+13:05:14.778687 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "SNOWFLAKE", schema: "ORGANIZATION_USAGE", table: "REMAINING_BALANCE_DAILY" }) and interval: None
+13:05:14.780713 [debug]:    Started downloading relations (1 items)
+13:05:15.715366 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "DBT_MONITORING"."MONITORING_SCHEMA" LIMIT 10000
+13:05:16.399612 [debug]:   Finished [  1.62s] downloading relations (1 items)
+13:05:16.399684 [info ]: Started downloading schemas
+13:05:16.878132 [debug]: Query executed on node unknown:
+describe table "DBT_MONITORING"."MONITORING_SCHEMA"."QUERY_BASE_OBJECT_ACCESS"
+13:05:17.003331 [debug]: Query executed on node unknown:
+describe table "DBT_MONITORING"."MONITORING_SCHEMA"."QUERY_DIRECT_OBJECT_ACCESS"
+13:05:17.076018 [debug]: Query executed on node unknown:
+describe table "DBT_MONITORING"."MONITORING_SCHEMA"."STG_ACCESS_HISTORY"
+13:05:17.127339 [debug]: Query executed on node unknown:
+describe table "DBT_MONITORING"."MONITORING_SCHEMA"."STG_QUERY_HISTORY"
+13:05:17.185626 [debug]: Query executed on node unknown:
+describe table "DBT_MONITORING"."MONITORING_SCHEMA"."STG_SERVERLESS_TASK_HISTORY"
+13:05:17.402235 [debug]: Query executed on node unknown:
+describe table "DBT_MONITORING"."MONITORING_SCHEMA"."STG_WAREHOUSE_METERING_HISTORY"
+13:05:17.478459 [info ]: Downloaded DBT_MONITORING.MONITORING_SCHEMA.query_base_object_access (schema)
+13:05:17.479687 [info ]: Downloaded DBT_MONITORING.MONITORING_SCHEMA.query_direct_object_access (schema)
+13:05:17.481922 [info ]: Downloaded DBT_MONITORING.MONITORING_SCHEMA.stg_access_history (schema)
+13:05:17.483939 [info ]: Downloaded DBT_MONITORING.MONITORING_SCHEMA.stg_query_history (schema)
+13:05:17.488401 [info ]: Downloaded DBT_MONITORING.MONITORING_SCHEMA.stg_serverless_task_history (schema)
+13:05:17.490014 [info ]: Downloaded DBT_MONITORING.MONITORING_SCHEMA.stg_warehouse_metering_history (schema)
+13:05:17.842264 [info ]: Started building task graph
+13:05:17.842991 [info ]: Finished building task graph [  0.00s]
+13:05:17.843469 [info ]: Started rendering (41 nodes)
+13:05:17.843489 [info ]: Started model MONITORING_SCHEMA.my_first_dbt_model
+13:05:17.843522 [debug]: Started rendering model MONITORING_SCHEMA.my_first_dbt_model
+13:05:17.843547 [info ]: Started model MONITORING_SCHEMA.warehouse_credits_map
+13:05:17.843554 [debug]: Started rendering model MONITORING_SCHEMA.warehouse_credits_map
+13:05:17.843567 [info ]: Started model MONITORING_SCHEMA.stg_access_history
+13:05:17.843582 [debug]: Started rendering model MONITORING_SCHEMA.stg_access_history
+13:05:17.843597 [info ]: Started model MONITORING_SCHEMA.dbt_queries
+13:05:17.843602 [debug]: Started rendering model MONITORING_SCHEMA.dbt_queries
+13:05:17.843616 [info ]: Started model MONITORING_SCHEMA.hourly_spend
+13:05:17.843622 [debug]: Started rendering model MONITORING_SCHEMA.hourly_spend
+13:05:17.843631 [info ]: Started model MONITORING_SCHEMA.stg_usage_in_currency_daily
+13:05:17.843643 [debug]: Started rendering model MONITORING_SCHEMA.stg_usage_in_currency_daily
+13:05:17.843661 [info ]: Started model MONITORING_SCHEMA.stg_storage_usage
+13:05:17.843672 [debug]: Started rendering model MONITORING_SCHEMA.stg_storage_usage
+13:05:17.843686 [info ]: Started model MONITORING_SCHEMA.stg_stage_storage_usage_history
+13:05:17.843683 [info ]: Finished downloading schemas [  1.44s]
+13:05:17.843701 [debug]: Started rendering model MONITORING_SCHEMA.stg_stage_storage_usage_history
+13:05:17.843723 [info ]: Started model MONITORING_SCHEMA.stg_serverless_task_history
+13:05:17.843744 [debug]: Started rendering model MONITORING_SCHEMA.stg_serverless_task_history
+13:05:17.843843 [info ]: Started model MONITORING_SCHEMA.stg_metering_daily_history
+13:05:17.843862 [debug]: Started rendering model MONITORING_SCHEMA.stg_metering_daily_history
+13:05:17.843882 [info ]: Started model MONITORING_SCHEMA.stg_database_storage_usage_history
+13:05:17.843898 [debug]: Started rendering model MONITORING_SCHEMA.stg_database_storage_usage_history
+13:05:17.843918 [info ]: Started model MONITORING_SCHEMA.stg_warehouse_metering_history
+13:05:17.843928 [debug]: Started rendering model MONITORING_SCHEMA.stg_warehouse_metering_history
+13:05:17.843948 [info ]: Started model MONITORING_SCHEMA.stg_query_history
+13:05:17.843965 [debug]: Started rendering model MONITORING_SCHEMA.stg_query_history
+13:05:17.843983 [info ]: Started model MONITORING_SCHEMA.stg_metering_history
+13:05:17.843993 [debug]: Started rendering model MONITORING_SCHEMA.stg_metering_history
+13:05:17.844010 [info ]: Started model MONITORING_SCHEMA.daily_rates
+13:05:17.844031 [debug]: Started rendering model MONITORING_SCHEMA.daily_rates
+13:05:17.844054 [info ]: Started model MONITORING_SCHEMA.stg_rate_sheet_daily
+13:05:17.844138 [debug]: Started rendering model MONITORING_SCHEMA.stg_rate_sheet_daily
+13:05:17.844189 [info ]: Started model MONITORING_SCHEMA.stg_remaining_balance_daily
+13:05:17.844204 [debug]: Started rendering model MONITORING_SCHEMA.stg_remaining_balance_daily
+13:05:17.893327 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_access_history at target\.lsp\compiled\models\staging\stg_access_history.sql
+13:05:17.894151 [info ]: Started analyzing (39 nodes)
+13:05:17.894192 [debug]: Started analyzing model MONITORING_SCHEMA.stg_access_history
+13:05:17.894368 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_metering_daily_history at target\.lsp\compiled\models\staging\stg_metering_daily_history.sql
+13:05:17.894458 [debug]: Started analyzing model MONITORING_SCHEMA.stg_metering_daily_history
+13:05:17.894501 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.dbt_queries at target\.lsp\compiled\models\dbt_queries.sql
+13:05:17.894615 [info ]:  Succeeded [  0.05s] model MONITORING_SCHEMA.dbt_queries (table)
+13:05:17.894674 [debug]: Finished rendering [  0.05s] model MONITORING_SCHEMA.stg_metering_daily_history [success]
+13:05:17.895302 [debug]: Finished rendering [  0.05s] model MONITORING_SCHEMA.stg_access_history [success]
+13:05:17.898970 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_serverless_task_history at target\.lsp\compiled\models\staging\stg_serverless_task_history.sql
+13:05:17.899213 [debug]: Started analyzing model MONITORING_SCHEMA.stg_serverless_task_history
+13:05:17.899337 [debug]: Finished rendering [  0.06s] model MONITORING_SCHEMA.stg_serverless_task_history [success]
+13:05:17.902477 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_warehouse_metering_history at target\.lsp\compiled\models\staging\stg_warehouse_metering_history.sql
+13:05:17.902740 [debug]: Started analyzing model MONITORING_SCHEMA.stg_warehouse_metering_history
+13:05:17.902835 [debug]: Finished rendering [  0.06s] model MONITORING_SCHEMA.stg_warehouse_metering_history [success]
+13:05:17.921033 [info ]:  Succeeded [  0.08s] model MONITORING_SCHEMA.stg_metering_daily_history (view)
+13:05:17.921293 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.stg_metering_daily_history [success]
+13:05:17.921404 [debug]: Finished rendering [  0.08s] model MONITORING_SCHEMA.dbt_queries [success]
+13:05:17.931356 [debug]: Compiled SQL for node model.snowflake_monitoring.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+13:05:17.931605 [debug]: Started analyzing model MONITORING_SCHEMA.my_first_dbt_model
+13:05:17.931691 [debug]: Finished rendering [  0.09s] model MONITORING_SCHEMA.my_first_dbt_model [success]
+13:05:17.936936 [info ]:  Succeeded [  0.09s] model MONITORING_SCHEMA.stg_access_history (incremental)
+13:05:17.937038 [debug]: Finished analyzing [  0.04s] model MONITORING_SCHEMA.stg_access_history [success]
+13:05:17.937112 [info ]: Started model MONITORING_SCHEMA.query_direct_object_access
+13:05:17.937166 [debug]: Started rendering model MONITORING_SCHEMA.query_direct_object_access
+13:05:17.937237 [info ]: Started model MONITORING_SCHEMA.query_base_object_access
+13:05:17.937254 [debug]: Started rendering model MONITORING_SCHEMA.query_base_object_access
+13:05:17.937587 [info ]:  Succeeded [  0.09s] model MONITORING_SCHEMA.stg_serverless_task_history (incremental)
+13:05:17.937631 [debug]: Finished analyzing [  0.04s] model MONITORING_SCHEMA.stg_serverless_task_history [success]
+13:05:17.947312 [info ]:  Succeeded [  0.10s] model MONITORING_SCHEMA.stg_warehouse_metering_history (incremental)
+13:05:17.947406 [debug]: Finished analyzing [  0.04s] model MONITORING_SCHEMA.stg_warehouse_metering_history [success]
+13:05:17.950056 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_database_storage_usage_history at target\.lsp\compiled\models\staging\stg_database_storage_usage_history.sql
+13:05:17.950166 [debug]: Started analyzing model MONITORING_SCHEMA.stg_database_storage_usage_history
+13:05:17.950206 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_query_history at target\.lsp\compiled\models\staging\stg_query_history.sql
+13:05:17.950244 [debug]: Started analyzing model MONITORING_SCHEMA.stg_query_history
+13:05:17.950280 [debug]: Finished rendering [  0.11s] model MONITORING_SCHEMA.stg_database_storage_usage_history [success]
+13:05:17.952600 [debug]: Finished rendering [  0.11s] model MONITORING_SCHEMA.stg_query_history [success]
+13:05:17.956137 [info ]:  Succeeded [  0.11s] model MONITORING_SCHEMA.my_first_dbt_model (table)
+13:05:17.956308 [debug]: Finished analyzing [  0.02s] model MONITORING_SCHEMA.my_first_dbt_model [success]
+13:05:17.956493 [info ]: Started model MONITORING_SCHEMA.my_second_dbt_model
+13:05:17.956600 [debug]: Started rendering model MONITORING_SCHEMA.my_second_dbt_model
+13:05:17.974035 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_metering_history at target\.lsp\compiled\models\staging\stg_metering_history.sql
+13:05:17.974269 [debug]: Started analyzing model MONITORING_SCHEMA.stg_metering_history
+13:05:17.974878 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_storage_usage at target\.lsp\compiled\models\staging\stg_storage_usage.sql
+13:05:17.974961 [debug]: Started analyzing model MONITORING_SCHEMA.stg_storage_usage
+13:05:17.975018 [debug]: Finished rendering [  0.13s] model MONITORING_SCHEMA.stg_storage_usage [success]
+13:05:17.977487 [info ]:  Succeeded [  0.13s] model MONITORING_SCHEMA.stg_database_storage_usage_history (view)
+13:05:17.977591 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.stg_database_storage_usage_history [success]
+13:05:17.977779 [debug]: Finished rendering [  0.13s] model MONITORING_SCHEMA.stg_metering_history [success]
+13:05:17.991102 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.warehouse_credits_map at target\.lsp\compiled\models\warehouse_credits_map.sql
+13:05:17.991211 [debug]: Started analyzing model MONITORING_SCHEMA.warehouse_credits_map
+13:05:17.991264 [debug]: Finished rendering [  0.15s] model MONITORING_SCHEMA.warehouse_credits_map [success]
+13:05:18.005038 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_rate_sheet_daily at target\.lsp\compiled\models\staging\stg_rate_sheet_daily.sql
+13:05:18.005207 [debug]: Started analyzing model MONITORING_SCHEMA.stg_rate_sheet_daily
+13:05:18.009267 [info ]:  Succeeded [  0.16s] model MONITORING_SCHEMA.stg_query_history (incremental)
+13:05:18.009349 [debug]: Finished analyzing [  0.06s] model MONITORING_SCHEMA.stg_query_history [success]
+13:05:18.009406 [info ]: Started model MONITORING_SCHEMA.warehouses_type2_dimension
+13:05:18.009440 [debug]: Started rendering model MONITORING_SCHEMA.warehouses_type2_dimension
+13:05:18.024281 [info ]:  Succeeded [  0.18s] model MONITORING_SCHEMA.stg_storage_usage (view)
+13:05:18.024406 [debug]: Finished analyzing [  0.05s] model MONITORING_SCHEMA.stg_storage_usage [success]
+13:05:18.024492 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_usage_in_currency_daily at target\.lsp\compiled\models\staging\stg_usage_in_currency_daily.sql
+13:05:18.024651 [debug]: Started analyzing model MONITORING_SCHEMA.stg_usage_in_currency_daily
+13:05:18.024776 [debug]: Finished rendering [  0.18s] model MONITORING_SCHEMA.stg_usage_in_currency_daily [success]
+13:05:18.025895 [info ]:  Succeeded [  0.18s] model MONITORING_SCHEMA.stg_metering_history (table)
+13:05:18.026078 [debug]: Finished analyzing [  0.05s] model MONITORING_SCHEMA.stg_metering_history [success]
+13:05:18.035935 [debug]: Finished rendering [  0.19s] model MONITORING_SCHEMA.stg_rate_sheet_daily [success]
+13:05:18.040979 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_remaining_balance_daily at target\.lsp\compiled\models\staging\stg_remaining_balance_daily.sql
+13:05:18.041124 [debug]: Started analyzing model MONITORING_SCHEMA.stg_remaining_balance_daily
+13:05:18.041182 [debug]: Finished rendering [  0.20s] model MONITORING_SCHEMA.stg_remaining_balance_daily [success]
+13:05:18.050214 [info ]:  Succeeded [  0.20s] model MONITORING_SCHEMA.stg_usage_in_currency_daily (view)
+13:05:18.051102 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.stg_usage_in_currency_daily [success]
+13:05:18.055848 [info ]:  Succeeded [  0.21s] model MONITORING_SCHEMA.stg_rate_sheet_daily (table)
+13:05:18.055972 [debug]: Finished analyzing [  0.05s] model MONITORING_SCHEMA.stg_rate_sheet_daily [success]
+13:05:18.063926 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.stg_stage_storage_usage_history at target\.lsp\compiled\models\staging\stg_stage_storage_usage_history.sql
+13:05:18.064641 [debug]: Started analyzing model MONITORING_SCHEMA.stg_stage_storage_usage_history
+13:05:18.065063 [debug]: Finished rendering [  0.22s] model MONITORING_SCHEMA.stg_stage_storage_usage_history [success]
+13:05:18.068113 [info ]:  Succeeded [  0.22s] model MONITORING_SCHEMA.stg_remaining_balance_daily (table)
+13:05:18.068383 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.stg_remaining_balance_daily [success]
+13:05:18.068511 [info ]: Started model MONITORING_SCHEMA.remaining_balance_daily_without_contract_view
+13:05:18.068566 [debug]: Started rendering model MONITORING_SCHEMA.remaining_balance_daily_without_contract_view
+13:05:18.087624 [info ]:  Succeeded [  0.24s] model MONITORING_SCHEMA.stg_stage_storage_usage_history (view)
+13:05:18.088100 [debug]: Finished analyzing [  0.02s] model MONITORING_SCHEMA.stg_stage_storage_usage_history [success]
+13:05:18.092357 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.query_direct_object_access at target\.lsp\compiled\models\query_direct_object_access.sql
+13:05:18.092483 [debug]: Started analyzing model MONITORING_SCHEMA.query_direct_object_access
+13:05:18.093613 [debug]: Finished rendering [  0.16s] model MONITORING_SCHEMA.query_direct_object_access [success]
+13:05:18.096556 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.query_base_object_access at target\.lsp\compiled\models\query_base_object_access.sql
+13:05:18.096876 [debug]: Started analyzing model MONITORING_SCHEMA.query_base_object_access
+13:05:18.096989 [debug]: Finished rendering [  0.16s] model MONITORING_SCHEMA.query_base_object_access [success]
+13:05:18.114206 [debug]: Compiled SQL for node model.snowflake_monitoring.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+13:05:18.114333 [debug]: Finished rendering [  0.16s] model MONITORING_SCHEMA.my_second_dbt_model [success]
+13:05:18.114342 [debug]: Started analyzing model MONITORING_SCHEMA.my_second_dbt_model
+13:05:18.122715 [info ]:  Succeeded [  0.17s] model MONITORING_SCHEMA.my_second_dbt_model (view)
+13:05:18.122836 [debug]: Finished analyzing [  0.01s] model MONITORING_SCHEMA.my_second_dbt_model [success]
+13:05:18.135253 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.warehouses_type2_dimension at target\.lsp\compiled\models\warehouses_type2_dimension.sql
+13:05:18.135392 [debug]: Started analyzing model MONITORING_SCHEMA.warehouses_type2_dimension
+13:05:18.135479 [debug]: Finished rendering [  0.13s] model MONITORING_SCHEMA.warehouses_type2_dimension [success]
+13:05:18.137840 [info ]:  Succeeded [  0.29s] model MONITORING_SCHEMA.warehouse_credits_map (view)
+13:05:18.137931 [debug]: Finished analyzing [  0.15s] model MONITORING_SCHEMA.warehouse_credits_map [success]
+13:05:18.138059 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.remaining_balance_daily_without_contract_view at target\.lsp\compiled\models\remaining_balance_daily_without_contract_view.sql
+13:05:18.138210 [debug]: Started analyzing model MONITORING_SCHEMA.remaining_balance_daily_without_contract_view
+13:05:18.138297 [debug]: Finished rendering [  0.07s] model MONITORING_SCHEMA.remaining_balance_daily_without_contract_view [success]
+13:05:18.143037 [info ]:  Succeeded [  0.07s] model MONITORING_SCHEMA.remaining_balance_daily_without_contract_view (view)
+13:05:18.143145 [debug]: Finished analyzing [  0.00s] model MONITORING_SCHEMA.remaining_balance_daily_without_contract_view [success]
+13:05:18.149435 [info ]:  Succeeded [  0.21s] model MONITORING_SCHEMA.query_direct_object_access (incremental)
+13:05:18.149577 [debug]: Finished analyzing [  0.06s] model MONITORING_SCHEMA.query_direct_object_access [success]
+13:05:18.149659 [info ]: Started model MONITORING_SCHEMA.query_direct_table_access
+13:05:18.149703 [debug]: Started rendering model MONITORING_SCHEMA.query_direct_table_access
+13:05:18.156805 [info ]:  Succeeded [  0.22s] model MONITORING_SCHEMA.query_base_object_access (incremental)
+13:05:18.156947 [debug]: Finished analyzing [  0.06s] model MONITORING_SCHEMA.query_base_object_access [success]
+13:05:18.157046 [info ]: Started model MONITORING_SCHEMA.query_base_table_access
+13:05:18.157079 [debug]: Started rendering model MONITORING_SCHEMA.query_base_table_access
+13:05:18.187012 [info ]:  Succeeded [  0.18s] model MONITORING_SCHEMA.warehouses_type2_dimension (table)
+13:05:18.187203 [debug]: Finished analyzing [  0.05s] model MONITORING_SCHEMA.warehouses_type2_dimension [success]
+13:05:18.187274 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.query_direct_table_access at target\.lsp\compiled\models\query_direct_table_access.sql
+13:05:18.187644 [debug]: Started analyzing model MONITORING_SCHEMA.query_direct_table_access
+13:05:18.187868 [debug]: Finished rendering [  0.04s] model MONITORING_SCHEMA.query_direct_table_access [success]
+13:05:18.193890 [info ]:  Succeeded [  0.04s] model MONITORING_SCHEMA.query_direct_table_access (view)
+13:05:18.194019 [debug]: Finished analyzing [  0.01s] model MONITORING_SCHEMA.query_direct_table_access [success]
+13:05:18.194726 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.query_base_table_access at target\.lsp\compiled\models\query_base_table_access.sql
+13:05:18.194942 [debug]: Started analyzing model MONITORING_SCHEMA.query_base_table_access
+13:05:18.195050 [debug]: Finished rendering [  0.04s] model MONITORING_SCHEMA.query_base_table_access [success]
+13:05:18.202295 [info ]:  Succeeded [  0.04s] model MONITORING_SCHEMA.query_base_table_access (view)
+13:05:18.202391 [debug]: Finished analyzing [  0.01s] model MONITORING_SCHEMA.query_base_table_access [success]
+13:05:18.399658 [debug]: Query executed on node model.dbt_snowflake_monitoring.hourly_spend:
+select coalesce(min(convert_timezone('UTC', start_time)), '2023-01-01 00:00:00') from DBT_MONITORING.MONITORING_SCHEMA.stg_metering_history
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "snowflake_monitoring", "target_name": "dev"} */
+13:05:18.431897 [debug]: Query executed on node model.dbt_snowflake_monitoring.daily_rates:
+select datediff(
+        day,
+        '2018-01-01',
+        dateadd(day, 1, current_date)
+        )
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "snowflake_monitoring", "target_name": "dev"} */
+13:05:18.436381 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.daily_rates at target\.lsp\compiled\models\daily_rates.sql
+13:05:18.436697 [debug]: Finished rendering [  0.59s] model MONITORING_SCHEMA.daily_rates [success]
+13:05:18.436814 [debug]: Started analyzing model MONITORING_SCHEMA.daily_rates
+13:05:18.522996 [debug]: Query executed on node model.dbt_snowflake_monitoring.hourly_spend:
+select coalesce(dateadd(hour, 1, max(convert_timezone('UTC', start_time))), '2023-01-01 01:00:00') from DBT_MONITORING.MONITORING_SCHEMA.stg_metering_history
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "snowflake_monitoring", "target_name": "dev"} */
+13:05:18.532981 [info ]:  Succeeded [  0.69s] model MONITORING_SCHEMA.daily_rates (table)
+13:05:18.533179 [debug]: Finished analyzing [  0.10s] model MONITORING_SCHEMA.daily_rates [success]
+13:05:18.533232 [info ]: Started model MONITORING_SCHEMA.cost_per_query
+13:05:18.533269 [debug]: Started rendering model MONITORING_SCHEMA.cost_per_query
+13:05:18.539160 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.cost_per_query at target\.lsp\compiled\models\cost_per_query.sql
+13:05:18.539328 [debug]: Finished rendering [  0.01s] model MONITORING_SCHEMA.cost_per_query [success]
+13:05:18.539439 [debug]: Started analyzing model MONITORING_SCHEMA.cost_per_query
+13:05:18.625182 [info ]:  Succeeded [  0.09s] model MONITORING_SCHEMA.cost_per_query (table)
+13:05:18.625281 [debug]: Finished analyzing [  0.09s] model MONITORING_SCHEMA.cost_per_query [success]
+13:05:18.625328 [info ]: Started model MONITORING_SCHEMA.Cost_By_Day_DB
+13:05:18.625366 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_Day_DB
+13:05:18.625439 [info ]: Started model MONITORING_SCHEMA.Cost_By_Day_WH
+13:05:18.625461 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_Day_WH
+13:05:18.625505 [info ]: Started model MONITORING_SCHEMA.Cost_By_Day
+13:05:18.625538 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_Day
+13:05:18.625565 [info ]: Started model MONITORING_SCHEMA.Cost_By_DB_WH
+13:05:18.625592 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_DB_WH
+13:05:18.625636 [info ]: Started model MONITORING_SCHEMA.Cost_By_Day_Type
+13:05:18.625652 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_Day_Type
+13:05:18.625666 [info ]: Started model MONITORING_SCHEMA.Cost_By_Type
+13:05:18.625718 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_Type
+13:05:18.625786 [info ]: Started model MONITORING_SCHEMA.Cost_By_performance
+13:05:18.625805 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_performance
+13:05:18.625929 [info ]: Started model MONITORING_SCHEMA.query_history_enriched
+13:05:18.626030 [debug]: Started rendering model MONITORING_SCHEMA.query_history_enriched
+13:05:18.626076 [info ]: Started model MONITORING_SCHEMA.Cost_By_WH
+13:05:18.626196 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_WH
+13:05:18.626243 [info ]: Started model MONITORING_SCHEMA.Cost_By_DataBase
+13:05:18.626316 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_DataBase
+13:05:18.626355 [info ]: Started model MONITORING_SCHEMA.Cost_Moy_By_Request
+13:05:18.626387 [debug]: Started rendering model MONITORING_SCHEMA.Cost_Moy_By_Request
+13:05:18.626419 [info ]: Started model MONITORING_SCHEMA.Cost_By_Expensive_Request
+13:05:18.626447 [debug]: Started rendering model MONITORING_SCHEMA.Cost_By_Expensive_Request
+13:05:18.626487 [info ]: Started model MONITORING_SCHEMA.real_vs_model_cost
+13:05:18.626512 [debug]: Started rendering model MONITORING_SCHEMA.real_vs_model_cost
+13:05:18.626539 [info ]: Started model MONITORING_SCHEMA.Cost_Moy_By_WH
+13:05:18.626563 [debug]: Started rendering model MONITORING_SCHEMA.Cost_Moy_By_WH
+13:05:18.626589 [info ]: Started model MONITORING_SCHEMA.Reaquest_Nbr_By_Day
+13:05:18.626604 [debug]: Started rendering model MONITORING_SCHEMA.Reaquest_Nbr_By_Day
+13:05:18.637575 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_DB_WH at target\.lsp\compiled\models\Mart\Cost_By_DB_WH.sql
+13:05:18.637706 [debug]: Finished rendering [  0.01s] model MONITORING_SCHEMA.Cost_By_DB_WH [success]
+13:05:18.637759 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_DB_WH
+13:05:18.655748 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.query_history_enriched at target\.lsp\compiled\models\query_history_enriched.sql
+13:05:18.655876 [info ]:  Succeeded [  0.03s] model MONITORING_SCHEMA.query_history_enriched (table)
+13:05:18.655962 [debug]: Finished rendering [  0.03s] model MONITORING_SCHEMA.query_history_enriched [success]
+13:05:18.657734 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.real_vs_model_cost at target\.lsp\compiled\models\Mart\real_vs_model_cost.sql
+13:05:18.657845 [debug]: Started analyzing model MONITORING_SCHEMA.real_vs_model_cost
+13:05:18.657895 [debug]: Finished rendering [  0.03s] model MONITORING_SCHEMA.real_vs_model_cost [success]
+13:05:18.659095 [info ]:  Succeeded [  0.03s] model MONITORING_SCHEMA.Cost_By_DB_WH (view)
+13:05:18.659160 [debug]: Finished analyzing [  0.02s] model MONITORING_SCHEMA.Cost_By_DB_WH [success]
+13:05:18.665139 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_Type at target\.lsp\compiled\models\Mart\Cost_By_Type.sql
+13:05:18.665248 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_Type
+13:05:18.665309 [debug]: Finished rendering [  0.04s] model MONITORING_SCHEMA.Cost_By_Type [success]
+13:05:18.675429 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_performance at target\.lsp\compiled\models\Mart\Cost_By_performance.sql
+13:05:18.675579 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_performance
+13:05:18.675643 [debug]: Finished rendering [  0.05s] model MONITORING_SCHEMA.Cost_By_performance [success]
+13:05:18.679495 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_Day_DB at target\.lsp\compiled\models\Mart\Cost_By_Day_DB.sql
+13:05:18.679640 [debug]: Finished rendering [  0.05s] model MONITORING_SCHEMA.Cost_By_Day_DB [success]
+13:05:18.679731 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_Day_DB
+13:05:18.683394 [info ]:  Succeeded [  0.06s] model MONITORING_SCHEMA.real_vs_model_cost (table)
+13:05:18.683454 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.real_vs_model_cost [success]
+13:05:18.683860 [info ]:  Succeeded [  0.06s] model MONITORING_SCHEMA.Cost_By_performance (view)
+13:05:18.683902 [debug]: Finished analyzing [  0.01s] model MONITORING_SCHEMA.Cost_By_performance [success]
+13:05:18.691602 [info ]:  Succeeded [  0.07s] model MONITORING_SCHEMA.Cost_By_Type (view)
+13:05:18.691663 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.Cost_By_Type [success]
+13:05:18.699096 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_DataBase at target\.lsp\compiled\models\Mart\Cost_By_DataBase.sql
+13:05:18.699214 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_DataBase
+13:05:18.699265 [debug]: Finished rendering [  0.07s] model MONITORING_SCHEMA.Cost_By_DataBase [success]
+13:05:18.701016 [info ]:  Succeeded [  0.07s] model MONITORING_SCHEMA.Cost_By_Day_DB (view)
+13:05:18.701067 [debug]: Finished analyzing [  0.02s] model MONITORING_SCHEMA.Cost_By_Day_DB [success]
+13:05:18.709828 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_WH at target\.lsp\compiled\models\Mart\Cost_By_WH.sql
+13:05:18.709952 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_WH
+13:05:18.710020 [debug]: Finished rendering [  0.08s] model MONITORING_SCHEMA.Cost_By_WH [success]
+13:05:18.713556 [info ]:  Succeeded [  0.09s] model MONITORING_SCHEMA.Cost_By_DataBase (view)
+13:05:18.713608 [debug]: Finished analyzing [  0.01s] model MONITORING_SCHEMA.Cost_By_DataBase [success]
+13:05:18.728275 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_Day at target\.lsp\compiled\models\Mart\Cost_By_Day.sql
+13:05:18.728530 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_Day
+13:05:18.739936 [info ]:  Succeeded [  0.11s] model MONITORING_SCHEMA.Cost_By_WH (view)
+13:05:18.740045 [debug]: Finished analyzing [  0.03s] model MONITORING_SCHEMA.Cost_By_WH [success]
+13:05:18.740168 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_Day_WH at target\.lsp\compiled\models\Mart\Cost_By_Day_WH.sql
+13:05:18.740255 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_Day_WH
+13:05:18.740344 [debug]: Finished rendering [  0.11s] model MONITORING_SCHEMA.Cost_By_Day_WH [success]
+13:05:18.758038 [debug]: Finished rendering [  0.13s] model MONITORING_SCHEMA.Cost_By_Day [success]
+13:05:18.758113 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_Moy_By_WH at target\.lsp\compiled\models\Mart\Cost_Moy_By_WH.sql
+13:05:18.758246 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_Moy_By_WH
+13:05:18.764535 [info ]:  Succeeded [  0.14s] model MONITORING_SCHEMA.Cost_By_Day (view)
+13:05:18.774445 [debug]: Finished analyzing [  0.05s] model MONITORING_SCHEMA.Cost_By_Day [success]
+13:05:18.774621 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Reaquest_Nbr_By_Day at target\.lsp\compiled\models\Mart\Reaquest_Nbr_By_Day.sql
+13:05:18.774779 [debug]: Started analyzing model MONITORING_SCHEMA.Reaquest_Nbr_By_Day
+13:05:18.774885 [debug]: Finished rendering [  0.15s] model MONITORING_SCHEMA.Cost_Moy_By_WH [success]
+13:05:18.774931 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_Moy_By_Request at target\.lsp\compiled\models\Mart\Cost_Moy_By_Request.sql
+13:05:18.775010 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_Moy_By_Request
+13:05:18.790812 [debug]: Finished rendering [  0.16s] model MONITORING_SCHEMA.Cost_Moy_By_Request [success]
+13:05:18.795721 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_Expensive_Request at target\.lsp\compiled\models\Mart\Cost_By_Expensive_Request.sql
+13:05:18.795978 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_Expensive_Request
+13:05:18.796057 [debug]: Finished rendering [  0.17s] model MONITORING_SCHEMA.Cost_By_Expensive_Request [success]
+13:05:18.796846 [info ]:  Succeeded [  0.17s] model MONITORING_SCHEMA.Cost_By_Day_WH (view)
+13:05:18.796910 [debug]: Finished analyzing [  0.06s] model MONITORING_SCHEMA.Cost_By_Day_WH [success]
+13:05:18.796994 [debug]: Finished rendering [  0.17s] model MONITORING_SCHEMA.Reaquest_Nbr_By_Day [success]
+13:05:18.811170 [info ]:  Succeeded [  0.18s] model MONITORING_SCHEMA.Cost_Moy_By_Request (view)
+13:05:18.811345 [debug]: Finished analyzing [  0.04s] model MONITORING_SCHEMA.Cost_Moy_By_Request [success]
+13:05:18.824959 [info ]:  Succeeded [  0.20s] model MONITORING_SCHEMA.Cost_Moy_By_WH (view)
+13:05:18.825170 [debug]: Finished analyzing [  0.07s] model MONITORING_SCHEMA.Cost_Moy_By_WH [success]
+13:05:18.826606 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.Cost_By_Day_Type at target\.lsp\compiled\models\Mart\Cost_By_Day_Type.sql
+13:05:18.826838 [debug]: Started analyzing model MONITORING_SCHEMA.Cost_By_Day_Type
+13:05:18.827026 [debug]: Finished rendering [  0.20s] model MONITORING_SCHEMA.Cost_By_Day_Type [success]
+13:05:18.832564 [info ]:  Succeeded [  0.20s] model MONITORING_SCHEMA.Cost_By_Expensive_Request (view)
+13:05:18.832762 [debug]: Finished analyzing [  0.04s] model MONITORING_SCHEMA.Cost_By_Expensive_Request [success]
+13:05:18.863953 [info ]:  Succeeded [  0.24s] model MONITORING_SCHEMA.Reaquest_Nbr_By_Day (view)
+13:05:18.864048 [debug]: Finished analyzing [  0.09s] model MONITORING_SCHEMA.Reaquest_Nbr_By_Day [success]
+13:05:18.865828 [info ]:  Succeeded [  0.24s] model MONITORING_SCHEMA.Cost_By_Day_Type (view)
+13:05:18.865893 [debug]: Finished analyzing [  0.04s] model MONITORING_SCHEMA.Cost_By_Day_Type [success]
+13:05:19.513378 [debug]: Query executed on node model.dbt_snowflake_monitoring.hourly_spend:
+select datediff(
+        hour,
+        '2026-03-18T21:00:00+00:00',
+        '2026-04-01T11:00:00+00:00'
+        )
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "snowflake_monitoring", "target_name": "dev"} */
+13:05:19.522710 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.hourly_spend at target\.lsp\compiled\models\hourly_spend.sql
+13:05:19.523605 [debug]: Started analyzing model MONITORING_SCHEMA.hourly_spend
+13:05:19.523615 [debug]: Finished rendering [  1.68s] model MONITORING_SCHEMA.hourly_spend [success]
+13:05:19.896179 [info ]:  Succeeded [  2.05s] model MONITORING_SCHEMA.hourly_spend (table)
+13:05:19.896260 [debug]: Finished analyzing [  0.37s] model MONITORING_SCHEMA.hourly_spend [success]
+13:05:19.896323 [info ]: Started model MONITORING_SCHEMA.daily_spend
+13:05:19.896400 [debug]: Started rendering model MONITORING_SCHEMA.daily_spend
+13:05:19.900058 [debug]: Compiled SQL for node model.dbt_snowflake_monitoring.daily_spend at target\.lsp\compiled\models\daily_spend.sql
+13:05:19.900375 [debug]: Started analyzing model MONITORING_SCHEMA.daily_spend
+13:05:19.900697 [debug]: Finished rendering [  0.00s] model MONITORING_SCHEMA.daily_spend [success]
+13:05:19.900773 [info ]: Finished rendering [  2.06s] (41 nodes, 0 skipped, 0 errors)
+13:05:19.912881 [info ]:  Succeeded [  0.01s] model MONITORING_SCHEMA.daily_spend (view)
+13:05:19.913171 [debug]: Finished analyzing [  0.01s] model MONITORING_SCHEMA.daily_spend [success]
+13:05:19.913196 [info ]: Finished analyzing [  2.02s] (39 nodes, 0 skipped, 0 errors)
+13:05:19.922428 [info ]: Cached model count updated: 42 models (accurate)
