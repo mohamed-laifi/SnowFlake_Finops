@@ -95,7 +95,7 @@ with rawdata as (
 
     select *
     from unioned
-    where generated_number <= 304
+    where generated_number <= 326
     order by generated_number
 
 
@@ -123,7 +123,7 @@ filtered as (
 
     select *
     from all_periods
-    where date_hour <= '2026-03-31T13:00:00+00:00'
+    where date_hour <= '2026-04-01T11:00:00+00:00'
 
 )
 
